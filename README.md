@@ -45,9 +45,9 @@ Workflow     Controlled Ablations · Paired-Seed Evaluation · LaTeX · pytest �
 
 <br/>
 
-<div align="center">
-
 ### Tech Stack
+
+<div align="center">
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=py,c,pytorch,sklearn,bash,linux,git,latex,github,vscode&theme=dark" alt="Core Languages & Systems" />
@@ -81,11 +81,7 @@ flowchart LR
     style D fill:#0f172a,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
 ```
 
-<div align="center">
-
 $$\text{Attention}(Q,K,V) = \text{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}} + M\right)V \qquad \cdot \qquad \mathbb{E}_{\hat{p}}[-\log q_\theta(x)] = H(\hat{p}) + D_{\text{KL}}(\hat{p}\,\Vert{}\,q_\theta)$$
-
-</div>
 
 <br/>
 
@@ -131,7 +127,7 @@ $$\text{Attention}(Q,K,V) = \text{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}} + M
 <br/>
 
 - **NumPy Models & Optimizers:** Closed-form OLS, Ridge/Lasso (Gaussian & Laplace MAP), stable log-sum-exp Logistic Regression, PCA (eigendecomposition & SVD), Lloyd's $k$-means; SGD, Momentum, RMSProp, Adam, and AdamW with finite-difference gradient checks.
-- **Math:** Real Analysis ($\varepsilon\text{–}\delta$, compactness, Bolzano–Weierstrass, EVT, IVT), Linear Algebra (QR, Spectral Theorem, SVD, Eckart–Young, pseudoinverse), Matrix Calculus (Jacobians, index-notation backprop), Probability & Info Theory (MGFs, MVN, Weak LLN, CLT, Entropy, KL via Jensen).
+- **Math:** Real Analysis ($\varepsilon\text{-}\delta$, compactness, Bolzano–Weierstrass, EVT, IVT), Linear Algebra (QR, Spectral Theorem, SVD, Eckart–Young, pseudoinverse), Matrix Calculus (Jacobians, index-notation backprop), Probability & Info Theory (MGFs, MVN, Weak LLN, CLT, Entropy, KL via Jensen).
 - **Algorithms & Data Structures:** Dynamic arrays, chained & open-addressed hash tables, BST, AVL, binary heaps, merge sort, randomized quicksort, BFS/DFS, topological sort, Dijkstra, and DP (SRTBOT) with unit-tested invariants.
 
 </details>
