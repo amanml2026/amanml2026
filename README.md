@@ -1,236 +1,69 @@
-<div align="center">
-
-<sub>JUST CURIOUS</sub>
-<br>
-<sub>Turning sand into intelligence...</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Aman%20Khanal&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Machine%20Learning%20%7C%20First%20Principles%20%7C%20Aspiring%20AI%20Systems%20Engineer&descAlignY=58&descSize=15&descColor=FFD60A" width="100%"/>
-
-<img src="https://img.shields.io/badge/📍-India-00F5D4?style=for-the-badge&labelColor=0d1117" />
-<img src="https://img.shields.io/badge/status-building_in_public-2C5364?style=for-the-badge&labelColor=0d1117" />
-
-<br/><br/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=00F5D4)](https://amanml2026.github.io/Portfolio-website/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/aman-khanal-4bb287227/)
-[![X](https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AmanKhanal_AI)
-[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:meena6aman@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amanml2026)
-
-</div>
-
-<br/>
-
-## 🧠 About Me
-
-I build machine learning systems: **from first principles, then production.** Before reaching for a library, I implement the algorithm by hand — because the ability to reason about a model's failure modes matters more than the ability to call `.fit()` on it.
-
-My long-term direction is **AI Systems Engineering** — the discipline sitting at the intersection of modeling, deployment, and governance that defines how frontier labs like OpenAI, Anthropic, DeepMind, and Meta AI actually ship models into the real world. That's the bar I'm building toward.
-
-```python
-class Aman:
-    def __init__(self):
-        self.role       = "ML Engineer, first-principles trained"
-        self.focus      = ["Machine Learning", "Deep Learning", "MLOps", "AI Governance"]
-        self.philosophy = "Understand it from scratch, then scale it with tools"
-        self.currently  = "Building deployable ML systems, not just notebooks"
-        self.target_bar = ["Meta", "OpenAI", "Anthropic", "Google DeepMind", "NVIDIA", "SpaceX"]
-        self.open_to    = ["collaboration", "internships", "research discussions"]
-
-    def say_hi(self) -> str:
-        return "Let's build something that ships."
-
-
-if __name__ == "__main__":
-    me = Aman()
-    print(me.say_hi())
-```
-
-<br/>
-
-## 🛠️ Engineering Stack
-
-<div align="center">
-
-| Layer | Tools |
-|:---|:---|
-| **Core Languages** | ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **Numerical Computing** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
-| **Modeling** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white) |
-| **Shipping** | ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
-
-</div>
-
-
-<br/>
-
-
-## ⚙️ What I'm Actually Doing
-
-- 🧮 **ML from scratch** — Implementing every algorithm by hand before touching a library, so the math is understood, not just imported.
-- 🖥️ **CS from first principles** — Going back to how computers actually work: memory, pointers, execution, not just high-level syntax.
-- 🔩 **Learning low-level** — C, systems thinking, and the layers beneath Python/NumPy.
-- 🏗️ **Applied ML pipelines** — Cleaning, feature engineering, and modeling on real, messy data end-to-end.
-- 🧰 **Interactive tooling** — Building things people can actually play with, not static notebooks.
-
-
-</div>
-
-<br/>
-
-## 🚀 Featured Projects
-
-<details open>
-<summary><b>🔬 ML-Algorithms-From-Scratch</b> — the foundation everything else here is built on</summary>
-<br/>
-
-A ground-up implementation of core ML — no `sklearn.fit()` shortcuts, every gradient derived and coded by hand.
-
-| Aspect | Details |
-|---|---|
-| **Stack** | Python, NumPy |
-| **Coverage** | Linear, Multiple, Polynomial & OLS Regression · Ridge, Lasso, Elastic Net · Logistic Regression, Perceptron, KNN, Linear SVM · Batch / Stochastic / Mini-batch Gradient Descent |
-| **Repository** | `amanml2026/ML-Algorithms-From-Scratch` |
-
-> **Why it matters:** proves the math is understood, not just imported — the same instinct that separates researchers from library users at top labs.
-
-</details>
-
-<details>
-<summary><b>🎯 ml-decision-surface-visualizer</b> — interactive Streamlit + Plotly tool</summary>
-<br/>
-
-| Aspect | Details |
-|---|---|
-| **Stack** | Python, Streamlit, Plotly |
-| **What it does** | Renders SGD decision boundaries updating live as hyperparameters change |
-| **Repository** | `amanml2026/ml-decision-surface-visualizer` |
-
-> **Why it matters:** shows I can build tools people *interact with*, not just static notebooks.
-
-</details>
-
-<details>
-<summary><b>🚢 titanic-survival-ml</b> — full applied ML pipeline</summary>
-<br/>
-
-| Aspect | Details |
-|---|---|
-| **Stack** | Python, Pandas, scikit-learn |
-| **Pipeline** | Cleaning → feature engineering (family size, title extraction) → model comparison → cross-validation |
-| **Repository** | `amanml2026/titanic-survival-ml` |
-
-> **Why it matters:** a disciplined, complete ML workflow on messy real-world data — the unglamorous 80% of the job.
-
-</details>
-
-<details>
-<summary><b>📊 sales-analysis-dashboard</b> — EDA & business storytelling</summary>
-<br/>
-
-| Aspect | Details |
-|---|---|
-| **Stack** | Python, Pandas, Matplotlib |
-| **What it does** | Translates raw sales data into decisions through exploratory analysis |
-| **Repository** | `amanml2026/sales-analysis-dashboard` |
-
-> **Why it matters:** data science is a communication discipline as much as a modeling one.
-
-</details>
-
-<details>
-<summary><b>📓 Field-notes</b> — a running log of what I'm learning and building</summary>
-<br/>
-
-| Aspect | Details |
-|---|---|
-| **Stack** | Markdown |
-| **What it does** | Documents experiments, debugging notes, and lessons learned while building ML systems |
-| **Repository** | [amanml2026/Field-notes](https://github.com/amanml2026/Field-notes) |
-
-> **Why it matters:** shows the thinking behind the code — not just polished results, but the reasoning trail that got there.
-
-</details>
-
-<br/>
-
-## 🎓 Certifications
-
-<div align="center">
-
-| Credential | Issuer |
-|---|---|
-| 🏆 [Supervised Machine Learning: Regression and Classification](./Certificates/supervised_ml_certificate_coursera.pdf) | DeepLearning.AI & Stanford University (Coursera) |
-| 🏆 [CS50x 2026](./Certificates/CS50x.pdf) | Harvard University |
-| 🏆 [Google Cloud AI](./Certificates/Google_Cloud_AI.pdf) | Google Cloud |
-| 🏆 [Microsoft Generative AI](./Certificates/Microsoft_GenerativeAI.pdf) | Microsoft |
-| 🏆 [Mathematics for Data Science](./Certificates/SkillUp_Math_for_DS.pdf) | SkillUp by Simplilearn |
-
-</div>
-
-<br/>
-
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=amanml2026&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=00F5D4&icon_color=2C5364&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanml2026&layout=compact&theme=tokyonight&hide_border=true&title_color=00F5D4&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" height="165"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=amanml2026&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00F5D4&line=2C5364&point=ffffff" alt="Contribution Graph" width="100%"/>
-
-</div>
-
-<br/>
-
-## 🔭 Current Focus
-
-```yaml
-learning:
-  - Deep Learning
-  - Model Deployment
-  - AI Governance & Monitoring
-
-building:
-  - Deployable ML systems (not just notebooks)
-  - Interactive ML tooling
-
-benchmarking_against:
-  - Meta AI
-  - OpenAI
-  - Anthropic
-  - Google DeepMind
-  - NVIDIA
-  - SpaceX
-
-open_to:
-  - Collaboration
-  - Internships
-  - Research discussions
-```
-
-<br/>
-
-## 📫 Let's Connect
-
-<div align="center">
-
-If you're working on ML systems, deployment, or AI governance tooling — I'd love to talk.
-
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amanml2026)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/aman-khanal-4bb287227/)
-[![X](https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AmanKhanal_AI)
-[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:meena6aman@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=00F5D4)](https://amanml2026.github.io/Portfolio-website/)
-
-📍 India
-
-*"Understand it from scratch, then scale it with tools."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
-
+<div align="center">Aman Khanal
+BS in Data Science and Applications · IIT Madras
+
+Artificial Intelligence Research · Machine Learning · Mathematical Foundations
+
+<a href="https://www.linkedin.com/in/aman-khanal/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://x.com/AmanKhanal_AI">
+  <img src="https://img.shields.io/badge/X-Follow-000000?style=flat&logo=x&logoColor=white" alt="X"/>
+</a>
+<a href="https://amanml2026.github.io/Portfolio-website/">
+  <img src="https://img.shields.io/badge/Website-Visit-555555?style=flat&logo=googlechrome&logoColor=white" alt="Website"/>
+</a>
+<a href="mailto:meena6aman@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+</a></div>About
+I am an undergraduate student pursuing a BS in Data Science and Applications at the Indian Institute of Technology Madras.
+
+My academic interests centre on artificial intelligence research, particularly machine learning, deep learning, neural networks, and the mathematical ideas underlying learning systems.
+
+This GitHub profile brings together software projects, implementations, experiments, and technical notes. I use it to document work, explore ideas, and develop a stronger understanding of the methods behind modern AI.
+Research interests
+- Artificial intelligence and machine learning
+- Deep learning and neural network architectures
+- Mathematical foundations of learning
+- Model representations, learning dynamics, and interpretability
+- AI alignment and safety
+These are areas of interest and study, not a claim of completed research specialisation.
+Selected work
+A selection of projects and repositories:
+Project	Description	Technologies
+ML Algorithms From Scratch	Implementations of classical machine-learning algorithms, including regression, classification, regularisation, and gradient-descent methods.	Python, NumPy
+ML Decision Surface Visualizer	An interactive tool for exploring classification decision boundaries and the effects of model and optimisation settings.	Python, Streamlit, Plotly
+Titanic Survival ML	An end-to-end classification project covering data preparation, feature engineering, model comparison, and validation.	Python, Pandas, scikit-learn
+Sales Analysis Dashboard	Exploratory analysis and visualisation of sales data.	Python, Pandas, Matplotlib
+Lexicon	A vocabulary-learning application for exploring words, meanings, and usage.	Web application
+For implementation details, setup instructions, and project-specific results, see each repository.
+Technical toolkit
+Languages
+
+
+Scientific computing and machine learning
+
+
+
+
+Development and visualisation
+
+
+This list reflects tools used in projects and coursework; it is not intended as a proficiency ranking.
+Current study
+My current learning is focused on strengthening the foundations needed for further work in AI:
+- Mathematics: calculus, linear algebra, probability, statistics, and optimisation
+- Computer science: programming, algorithms, and computational thinking
+- Machine learning: classical methods, learning theory, and model evaluation
+- Deep learning: neural networks, optimisation, and modern architectures
+Certifications and coursework
+- [Supervised Machine Learning: Regression and Classification](./Certificates/supervised_ml_certificate_coursera.pdf) — DeepLearning.AI / Stanford University (Coursera)
+- [CS50x 2026](./Certificates/CS50x.pdf) — Harvard University
+- [Google Cloud AI](./Certificates/Google_Cloud_AI.pdf) — Google Cloud
+- [Microsoft Generative AI](./Certificates/Microsoft_GenerativeAI.pdf) — Microsoft
+- [Mathematics for Data Science](./Certificates/SkillUp_Math_for_DS.pdf) — Simplilearn
+GitHub activity
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=amanml2026&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanml2026&layout=compact&hide_border=true" alt="Most used languages"/><img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=amanml2026&hide_border=true" alt="GitHub contribution activity"/></div><div align="center">Selected work, ongoing study, and technical notes.
+
+<sub>Based in India · Open to thoughtful technical discussions and collaboration.</sub>
 </div>
