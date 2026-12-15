@@ -12,11 +12,21 @@
 
 <br/>
 
-[[https://img.shields.io/badge/Portfolio-0b0f19?style=for-the-badge&logo=vercel&logoColor=38BDF8]](https://amanml2026.github.io/Portfolio-website/)
-[[https://img.shields.io/badge/GitHub-0b0f19?style=for-the-badge&logo=github&logoColor=F8FAFC]](https://github.com/amanml2026)
-[[https://custom-icon-badges.demolab.com/badge/LinkedIn-0b0f19?style=for-the-badge&logo=linkedin&logoColor=0A66C2]](https://www.linkedin.com/in/aman-khanal/)
-[[https://img.shields.io/badge/X-0b0f19?style=for-the-badge&logo=x&logoColor=F8FAFC]](https://x.com/AmanKhanal_AI)
-[[https://img.shields.io/badge/Email-0b0f19?style=for-the-badge&logo=gmail&logoColor=EA4335]](mailto:meena6aman@gmail.com)
+<a href="https://amanml2026.github.io/Portfolio-website/">
+  <img src="https://img.shields.io/badge/Portfolio-0b0f19?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+</a>
+<a href="https://github.com/amanml2026">
+  <img src="https://img.shields.io/badge/GitHub-0b0f19?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/aman-khanal/">
+  <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0b0f19?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+</a>
+<a href="https://x.com/AmanKhanal_AI">
+  <img src="https://img.shields.io/badge/X-0b0f19?style=for-the-badge&logo=x&logoColor=F8FAFC" alt="X" />
+</a>
+<a href="mailto:meena6aman@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0b0f19?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+</a>
 
 </div>
 
